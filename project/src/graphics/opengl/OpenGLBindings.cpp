@@ -764,14 +764,22 @@ namespace lime {
 
 	void lime_gl_clear_depth (float depth) {
 
-		glClearDepth (depth);
+		#ifdef glClearDepth
+			glClearDepth (depth);
+		#else
+			glClearDepthf (depth);
+		#endif
 
 	}
 
 
 	HL_PRIM void HL_NAME(hl_gl_clear_depth) (float depth) {
 
-		glClearDepth (depth);
+		#ifdef glClearDepth
+			glClearDepth (depth);
+		#else
+			glClearDepthf (depth);
+		#endif
 
 	}
 

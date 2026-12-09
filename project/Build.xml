@@ -531,7 +531,7 @@
 				<lib name="-landroid" />
 				<lib name="-lm" />
 				<lib name="-lEGL" />
-				<lib name="-lGLESv2" />
+				<lib name="-lGLESv3" />
 				<lib name="-lOpenSLES" />
 
 			</section>
